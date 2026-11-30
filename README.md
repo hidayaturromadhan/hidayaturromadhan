@@ -17,21 +17,28 @@
 ### Tentang Saya
 Lulusan **Politeknik Negeri Bengkalis** yang berfokus sebagai **Full-Stack Web Developer**. Mengembangkan aplikasi web, sistem informasi, toko online, platform top-up, sistem monitoring, hingga website company profile berbasis **Laravel**, **Next.js / React**, **TypeScript**, dan **MySQL**. Berdomisili di Riau, Indonesia.
 
-### Proyek Pilihan di GitHub
-- **[budidaya-bibit-ikan](https://github.com/hidayaturromadhan/budidaya-bibit-ikan)** — Sistem web penjualan budidaya bibit ikan berbasis Laravel 12 dengan integrasi Google SSO dan pembayaran Midtrans (QRIS).
-- **[kaiden-topup-platform](https://github.com/hidayaturromadhan/kaiden-topup-platform)** — Platform top-up berbasis Laravel dan Tailwind CSS.
-- **[meetinteraktif](https://github.com/hidayaturromadhan/meetinteraktif)** — Aplikasi web berbasis TypeScript.
-- **[muezzastore](https://github.com/hidayaturromadhan/muezzastore)** — Sistem toko online berbasis Laravel.
-- **[nitipin](https://github.com/hidayaturromadhan/nitipin)** — Produk sistem berbasis website jasa titip (Nitipin).
-- **[bsp-zapin](https://github.com/hidayaturromadhan/bsp-zapin)** — Website korporat dan sistem manajemen internal BSP Zapin berbasis Laravel 12 (CMS, monitoring operasional, pelaporan WBS, RBAC).
-- **[pcpbspsystem](https://github.com/hidayaturromadhan/pcpbspsystem)** & **[siem-monitor](https://github.com/hidayaturromadhan/siem-monitor)** — Sistem monitoring dan pelaporan berbasis Laravel.
-- **[hidup-digital](https://github.com/hidayaturromadhan/hidup-digital)** — Proyek agency & portal layanan web/mobile ([Live preview](https://hidup-digital.vercel.app)).
-- **[portfolio-hidayatur](https://github.com/hidayaturromadhan/portfolio-hidayatur)** — Website portofolio pribadi ([Live preview](https://portfolio-hidayatur.vercel.app)).
+<!-- AUTO-SUMMARY:START -->
+- **Repositori Publik:** 26 | **Total Bintang:** 2 | **Pengikut:** 6
+<!-- AUTO-SUMMARY:END -->
+
+### Proyek Terbaru di GitHub
+<!-- AUTO-PROJECTS:START -->
+- **[budidaya-bibit-ikan](https://github.com/hidayaturromadhan/budidaya-bibit-ikan)** `Blade` — Sistem web penjualan budidaya bibit ikan berbasis Laravel 12 dengan integrasi Google SSO dan pembayaran Midtrans (QRIS). *(update Nov 2026)*
+- **[kaiden-topup-platform](https://github.com/hidayaturromadhan/kaiden-topup-platform)** `Blade` — Repositori proyek Blade *(update Nov 2026)*
+- **[hidayaturromadhan.github.io](https://github.com/hidayaturromadhan/hidayaturromadhan.github.io)** `HTML` — Repositori proyek HTML *(update Nov 2026)*
+- **[meetinteraktif](https://github.com/hidayaturromadhan/meetinteraktif)** `TypeScript` — Repositori proyek TypeScript *(update Sep 2026)*
+- **[muezzastore](https://github.com/hidayaturromadhan/muezzastore)** `Blade` — Repositori proyek Blade *(update Sep 2026)*
+- **[nitipin](https://github.com/hidayaturromadhan/nitipin)** — Produk Sistem Berbasis Website Jasa Titip (Nitipin) *(update Agu 2026)*
+- **[pcpbspsystem](https://github.com/hidayaturromadhan/pcpbspsystem)** `Blade` — Repositori proyek Blade *(update Jun 2026)*
+- **[siem-monitor](https://github.com/hidayaturromadhan/siem-monitor)** `Blade` — Repositori proyek Blade *(update Jun 2026)*
+<!-- AUTO-PROJECTS:END -->
 
 ### Tech Stack
+<!-- AUTO-STACK:START -->
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,react,html,css,tailwind,python,mysql,git,github,linux,docker&perline=8" alt="tech stack" />
 </p>
+<!-- AUTO-STACK:END -->
 
 ### Statistik & Streak GitHub
 <p align="center">
