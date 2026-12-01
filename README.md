@@ -18,7 +18,7 @@
 Lulusan **Politeknik Negeri Bengkalis** yang berfokus sebagai **Full-Stack Web Developer**. Mengembangkan aplikasi web, sistem informasi, toko online, platform top-up, sistem monitoring, hingga website company profile berbasis **Laravel**, **Next.js / React**, **TypeScript**, dan **MySQL**. Berdomisili di Riau, Indonesia.
 
 <!-- AUTO-SUMMARY:START -->
-- **Repositori Publik:** 26 | **Total Bintang:** 2 | **Pengikut:** 6
+- **Repositori Publik:** 26 | **Total Bintang:** 0 | **Pengikut:** 6
 <!-- AUTO-SUMMARY:END -->
 
 ### Proyek Terbaru di GitHub
@@ -36,7 +36,7 @@ Lulusan **Politeknik Negeri Bengkalis** yang berfokus sebagai **Full-Stack Web D
 ### Tech Stack
 <!-- AUTO-STACK:START -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,react,html,css,tailwind,python,mysql,git,github,linux,docker&perline=8" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,html,ts,nextjs,react,js,css,tailwind,python,mysql,git,github,linux,docker&perline=8" alt="tech stack" />
 </p>
 <!-- AUTO-STACK:END -->
 
